@@ -1,6 +1,6 @@
 ## Hi, I'm Rishi Shah
 
-### Full Stack Developer at Zyra | Computer Science Student at UIC 
+### Full Stack Developer at Zyra
 
 I am a Computer Science student at the University of Illinois Chicago and a Full Stack Developer at Zyra. I'm passionate about software engineering, problem solving, and building technology that makes a meaningful impact.
 
