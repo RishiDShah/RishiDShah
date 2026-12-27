@@ -1,22 +1,28 @@
-## About Me 👋
+## Hi, I'm Rishi Shah
 
-I’m a Full Stack Engineer based in Chicago with experience building backend services, web apps and data pipelines. I work mostly in Java and Python, using Spring Boot, Docker, AWS and NoSQL databases. I enjoy turning messy real world problems into clean, reliable systems, and I’m always looking to learn new tools and build things people actually use.
+### Full Stack Developer at Zyra | Computer Science Student at UIC 
 
-## Connect With Me 👋
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/RishiDShah)   
+I am a Computer Science student at the University of Illinois Chicago and a Full Stack Developer at Zyra. I'm passionate about software engineering, problem solving, and building technology that makes a meaningful impact.
 
+My professional experience includes developing AI powered applications, automating website optimization, integrating APIs, and deploying cloud based services. Through my academic and professional work, I have gained experience in both frontend and backend development.
 
-<!--
-**RishiDShah/RishiDShah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy exploring new technologies, expanding my technical skills, and finding creative solutions to real world problems. My goal is to continue growing as a software engineer and build innovative and scalable applications.
 
-Here are some ideas to get you started:
+## Technical Skills 
+- Languages: Python, Java, JavaScript, C, C++, C#, SQL
+- Frameworks: React, Node.js, Spring Boot, Django
+- Databases: MySQL, PostgreSQL, MongoDB
+- Cloud & DevOps: AWS, Azure, Docker, Jenkins
+- Tools & Technologies: Git, GitHub, REST APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### [UIC Time Machine](https://github.com/RishiShahhh/UIC-Time-Machine)
+An iOS augmented reality application that allows users to explore historical and present day environments at UIC.
+
+### [Chicagoland Commuter](https://github.com/RishiShahhh/Chicagoland-Commuter)
+A work in progress trip planning application that compares public transportation, driving, and park-and-ride options throughout the Chicago metropolitan area.
+
+## Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/rishidshah/)
+- Location: Chicago, IL
